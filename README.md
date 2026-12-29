@@ -2,7 +2,7 @@
 
 Buscador de países por **nombre**, **capital** o **región**, con población, superficie, densidad, idiomas, moneda y países limítrofes.
 
-**Demo:** https://leandrocarlino.github.io/paisesApp/
+**Demo:** https://leandrocarlino.github.io/paises-app/
 
 Reescrito en **Angular 22** con standalone components y signals. Los datos viajan en un JSON local, así que **no depende de ninguna API externa ni de una API key**.
 
